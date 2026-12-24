@@ -21,7 +21,7 @@ An autonomous microservice for intelligent sorting and renaming of personal docu
 
 ---
 
-## 📁 Directory Structure Convention Example
+## 📁 Directory Structure Convention
 
 Prepare your working directory with an inbox folder (`Documents_to_sort`) and empty folders for each person before running the container:
 
