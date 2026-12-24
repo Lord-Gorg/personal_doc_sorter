@@ -23,10 +23,10 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build and push Docker image
-        uses: docker/build-push-action@v5
+        uses: docker/build-push-action@v6
         with:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/personal-doc-sorter:latest
-            ghcr.io/${{ github.repository_owner }}/personal-doc-sorter:${{ github.ref_name }}
+            ghcr.io/lord-gorg/personal-doc-sorter:latest
+            ghcr.io/lord-gorg/personal-doc-sorter:${{ github.ref_name }}
